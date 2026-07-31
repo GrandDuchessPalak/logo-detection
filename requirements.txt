@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.15
+datasets>=2.19
+pillow
+requests
+pandas
+pyyaml
+pytest

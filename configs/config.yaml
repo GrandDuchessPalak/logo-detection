@@ -1,0 +1,27 @@
+seed: 42
+
+data:
+  train_dataset: "axonstan/LogoDet-3K"
+  train_samples: 15000
+  image_size: 224
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+model:
+  backbone_channels: [32, 64, 128]
+
+train:
+  epochs: 400
+  batch_size: 16
+  lr: 0.0001
+  optimizer: adam
+  checkpoint_dir: "outputs/checkpoints"
+  save_every: 20
+
+inference:
+  eval_dataset: "laion/laion2B-en"
+  num_images: 10000
+  confidence_threshold: 0.5
+  timeout_sec: 2
+  num_workers: 16
+  results_csv: "outputs/results/predictions.csv"

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+outputs/checkpoints/*.pt
+outputs/results/*.csv
+.ipynb_checkpoints/
+*.egg-info/
+venv/
